@@ -1,0 +1,12 @@
+{
+  "title": "Regulation (EU) 2024/1689 — Artificial Intelligence Act",
+  "source": "EUR-Lex",
+  "source_type": "PDF converted to TXT",
+  "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689",
+  "celex_id": "32024R1689",
+  "language": "EN",
+  "local_txt_path": "backend/app/kb/raw/eu_ai_act_2024_1689.txt",
+  "local_pdf_path": "backend/app/kb/raw/eu_ai_act_2024_1689.pdf",
+  "prepared_at": "2026-06-22T08:02:05.089944+00:00",
+  "kb_version": "eu-ai-act-2024-1689-EN-2026-06-22"
+}

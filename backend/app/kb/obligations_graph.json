@@ -1,0 +1,227 @@
+{
+  "version": "1.0.0",
+  "source": "Regulation (EU) 2024/1689",
+  "description": "Deterministic obligation mapping for MVP risk tiers. Edit by consultants; do not invent obligations outside this graph.",
+  "risk_tiers": [
+    "prohibited",
+    "high-risk",
+    "limited-risk",
+    "minimal-risk",
+    "gpai"
+  ],
+  "prohibited": {
+    "default_obligations": [
+      {
+        "article": "Article 5",
+        "title": "Prohibited AI practices — escalation and human legal review",
+        "risk_tier": "prohibited",
+        "required_evidence": [
+          "use-case description confirming prohibited practice scope",
+          "escalation record to legal or compliance reviewer",
+          "documented decision to halt deployment or market placement"
+        ],
+        "severity": "critical",
+        "source": "Regulation (EU) 2024/1689"
+      }
+    ],
+    "optional_recommendations": []
+  },
+  "high-risk": {
+    "default_obligations": [
+      {
+        "article": "Article 9",
+        "title": "Risk management system",
+        "risk_tier": "high-risk",
+        "required_evidence": [
+          "risk management process documentation",
+          "risk assessment and residual-risk acceptance records",
+          "lifecycle testing and review procedures"
+        ],
+        "severity": "high",
+        "source": "Regulation (EU) 2024/1689"
+      },
+      {
+        "article": "Article 10",
+        "title": "Data and data governance",
+        "risk_tier": "high-risk",
+        "required_evidence": [
+          "training, validation and testing dataset documentation",
+          "data lineage and governance policies",
+          "bias detection and mitigation reports"
+        ],
+        "severity": "high",
+        "source": "Regulation (EU) 2024/1689"
+      },
+      {
+        "article": "Article 11",
+        "title": "Technical documentation",
+        "risk_tier": "high-risk",
+        "required_evidence": [
+          "technical documentation package",
+          "Annex IV content mapping",
+          "conformity assessment file index"
+        ],
+        "severity": "high",
+        "source": "Regulation (EU) 2024/1689"
+      },
+      {
+        "article": "Article 12",
+        "title": "Record-keeping",
+        "risk_tier": "high-risk",
+        "required_evidence": [
+          "automatic logging design",
+          "log retention and access policy",
+          "sample audit trail records"
+        ],
+        "severity": "high",
+        "source": "Regulation (EU) 2024/1689"
+      },
+      {
+        "article": "Article 13",
+        "title": "Transparency and instructions for use",
+        "risk_tier": "high-risk",
+        "required_evidence": [
+          "instructions for use for deployers",
+          "capability and limitation disclosures",
+          "performance metrics and known failure modes"
+        ],
+        "severity": "high",
+        "source": "Regulation (EU) 2024/1689"
+      },
+      {
+        "article": "Article 14",
+        "title": "Human oversight",
+        "risk_tier": "high-risk",
+        "required_evidence": [
+          "human oversight measures design",
+          "override or stop-control procedures",
+          "operator training and review workflows"
+        ],
+        "severity": "high",
+        "source": "Regulation (EU) 2024/1689"
+      },
+      {
+        "article": "Article 15",
+        "title": "Accuracy, robustness and cybersecurity",
+        "risk_tier": "high-risk",
+        "required_evidence": [
+          "accuracy and robustness benchmarks",
+          "cybersecurity assessment results",
+          "adversarial testing or resilience reports"
+        ],
+        "severity": "high",
+        "source": "Regulation (EU) 2024/1689"
+      }
+    ],
+    "domain_obligations": {
+      "biometrics": {
+        "annex_iii_area": "1. Biometrics",
+        "additional_obligations": [
+          {
+            "article": "Article 12",
+            "title": "Record-keeping — biometric identification logs",
+            "risk_tier": "high-risk",
+            "required_evidence": [
+              "use-period logging for biometric identification systems",
+              "verification personnel identification records"
+            ],
+            "severity": "high",
+            "source": "Regulation (EU) 2024/1689"
+          }
+        ]
+      },
+      "employment": {
+        "annex_iii_area": "4. Employment, workers' management and access to self-employment",
+        "additional_obligations": []
+      }
+    },
+    "optional_recommendations": []
+  },
+  "limited-risk": {
+    "default_obligations": [
+      {
+        "article": "Article 50",
+        "title": "Transparency obligations for providers and deployers of certain AI systems",
+        "risk_tier": "limited-risk",
+        "required_evidence": [
+          "user-facing AI interaction disclosure",
+          "synthetic content marking or labelling design",
+          "deep-fake or AI-generated text disclosure workflows"
+        ],
+        "severity": "medium",
+        "source": "Regulation (EU) 2024/1689"
+      }
+    ],
+    "optional_recommendations": []
+  },
+  "minimal-risk": {
+    "default_obligations": [],
+    "optional_recommendations": [
+      {
+        "article": "Best practice",
+        "title": "Voluntary responsible AI documentation",
+        "risk_tier": "minimal-risk",
+        "required_evidence": [
+          "internal AI use policy",
+          "basic model or system documentation",
+          "incident reporting procedure"
+        ],
+        "severity": "low",
+        "source": "Regulation (EU) 2024/1689 — non-mandatory recommendation"
+      }
+    ]
+  },
+  "gpai": {
+    "default_obligations": [
+      {
+        "article": "Chapter V / Article 53",
+        "title": "Model documentation",
+        "risk_tier": "gpai",
+        "required_evidence": [
+          "technical documentation of the GPAI model",
+          "training and testing process description",
+          "evaluation results summary"
+        ],
+        "severity": "high",
+        "source": "Regulation (EU) 2024/1689"
+      },
+      {
+        "article": "Chapter V / Article 53",
+        "title": "Copyright policy summary",
+        "risk_tier": "gpai",
+        "required_evidence": [
+          "copyright compliance policy",
+          "rights-reservation compliance approach",
+          "training data rights management summary"
+        ],
+        "severity": "medium",
+        "source": "Regulation (EU) 2024/1689"
+      },
+      {
+        "article": "Chapter V / Article 53",
+        "title": "Transparency documentation for downstream providers",
+        "risk_tier": "gpai",
+        "required_evidence": [
+          "model capabilities and limitations documentation",
+          "integration guidance for AI system providers",
+          "public training-data content summary"
+        ],
+        "severity": "medium",
+        "source": "Regulation (EU) 2024/1689"
+      },
+      {
+        "article": "Chapter V / Article 55",
+        "title": "Systemic risk evaluation (if applicable)",
+        "risk_tier": "gpai",
+        "required_evidence": [
+          "systemic risk designation assessment",
+          "adversarial testing documentation",
+          "serious incident reporting procedure"
+        ],
+        "severity": "high",
+        "source": "Regulation (EU) 2024/1689"
+      }
+    ],
+    "optional_recommendations": []
+  }
+}

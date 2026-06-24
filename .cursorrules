@@ -1,0 +1,17 @@
+# AI Act Compliance Analyzer — Cursor Rules
+
+- Prioritize simple working MVP code over complex abstractions.
+- Do not invent legal obligations.
+- Legal conclusions must eventually be grounded in retrieved AI Act context or deterministic graph mappings.
+- Always preserve article metadata in RAG outputs.
+- Use Pydantic schemas for structured outputs.
+- Keep human validation mandatory before report generation.
+- Add tests for new backend behavior.
+- Avoid adding MCP, Neo4j, authentication, or cloud deployment until the core MVP is complete.
+- Use clear errors and explicit fallbacks.
+- Do not use private client data.
+- Every generated report must eventually include date, KB version, disclaimer, and evidence table.
+- Prefer readable code over clever code.
+- Do not silently swallow exceptions.
+- Keep functions small and testable.
+- Document assumptions in docs/methodology.md.
